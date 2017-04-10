@@ -2,6 +2,11 @@ As the README file says, **windowMessenger** is a script that allows communicati
 
 `<script src="windowMessenger.js" data-autoregister="true"></script>`
 
-Next you will need to send a message from the parent window and have the child iFrame window intercept and do something with the message.
+Next, you will need to send a message from the parent window to the child iFrame window where it will be intercepted and handled. Code in the parent window could look something like this.
 
+`$(window).messenger("post", "How are you today?");`
+
+The code on the child iFrame may look something like this.
+
+`$(window).on("messageReceived", function(ev, message, id) { alert(message); });`
 
