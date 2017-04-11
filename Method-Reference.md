@@ -1,0 +1,1 @@
+**windowMessenger** is a jQuery UI based widget and is directly placed on the window object. Calls to the **windowMessenger** widget will look like `$(window).messenger("methodName", arg1, arg2);`.
