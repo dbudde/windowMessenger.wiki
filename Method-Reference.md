@@ -19,4 +19,10 @@ Executes a method that is present in another window or passes a function to be e
     
     $(window).messenger("execute", function(m) { alert(m); }, [message], "frame02");
 
+
 ### getWindow(windowName, windowOnly)
+Retrieves a registered window by the **windowName**. If the window does not exist, then nothing is returned.
+
+#### Arguments
+* **windowName** - (string / required) The registered name of the window to retrieve.
+* **windowOnly** - (boolean / optional / default: true) Whether to return the window object only or the internal object wrapper.
