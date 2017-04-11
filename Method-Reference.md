@@ -14,14 +14,12 @@ Executes a method that is present in another window or passes a function to be e
 * **args** - (array / required) An array of arguments to pass to the method to be executed.
 * **windowName** - (string / optional) The registered name of the window to execute the method at. If not present, the 'default' window is used.
 
-#### Usage	
-~~~~
+#### Usage
     $(window).messenger("execute", "openDialogOnWindow", [title, message]);
     
     $(window).messenger("execute", function(m) { alert(m); }, [message], "frame02");
-~~~~
-
-
+<br>
+<br>
 ### getWindow(windowName, windowOnly)
 Retrieves a registered window by the **windowName**. If the window does not exist, then nothing is returned.
 
