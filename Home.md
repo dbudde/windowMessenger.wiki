@@ -1,4 +1,4 @@
-As the README file says, **windowMessenger** is a script that allows communication between two windows. Now lets show how that is possible. For this example, it is assumed that there is a parent window and a child iFrame window. First you will need to include the **windowMessenger** script into your two windows like this.
+**windowMessenger** is a script that allows communication between two windows. To see how this is possible, lets start with some quick and easy example code. For this example, it is assumed that there is a parent window and a child iFrame window. First you will need to include the **windowMessenger** script into your two windows like this.
 
 `<script src="windowMessenger.js" data-autoregister="true"></script>`
 
