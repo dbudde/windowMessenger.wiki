@@ -10,6 +10,13 @@ The rest of this section provides information on the public method reference for
 Executes a method that is present in another window or passes a function to be executed in the other window.
 
 #### Arguments
-* **method** - (string or function: required) Either the name of the method to execute on the receiving window or an actual function to execute in the receiving window.
-* **args** - (array: required) An array of arguments to pass to the method to be executed.
-* **windowName** - (string: optional) The registered name of the window to execute the method at. If not present, the 'default' window is used.
+* **method** - (string or function / required) Either the name of the method to execute on the receiving window or an actual function to execute in the receiving window.
+* **args** - (array / required) An array of arguments to pass to the method to be executed.
+* **windowName** - (string / optional) The registered name of the window to execute the method at. If not present, the 'default' window is used.
+
+#### Usage
+    $(window).messenger("execute", "openDialogOnWindow", [title, message]);
+    
+    $(window).messenger("execute", function(m) { alert(m); }, [message], "frame02");
+
+### getWindow(windowName, windowOnly)
