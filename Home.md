@@ -10,4 +10,6 @@ The code on the child iFrame may look something like this.
 
 `$(window).on("messageReceived", function(ev, message, id) { alert(message); });`
 
-You can see an extended example if you download the code base examples directory. You can see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action as well by clicking on the link.
+You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
+
+## Automatic Registration
