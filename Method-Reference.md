@@ -1,1 +1,15 @@
-**windowMessenger** is a jQuery UI based widget and is directly placed on the window object. Calls to the **windowMessenger** widget will look like `$(window).messenger("methodName", arg1, arg2);`.
+**windowMessenger** is a jQuery UI based widget and is directly placed on the window object. Calls to the **windowMessenger** widget will look similar to this.
+
+`$(window).messenger("methodName", arg1, arg2);`
+
+The rest of this section provides information on the public method reference for **windowMessenger**.
+
+## Methods
+
+### execute(method, args, windowName)
+Executes a method that is present in another window or passes a function to be executed in the other window.
+
+#### Arguments
+* **method** - (required) Either the name of the method to execute on the receiving window or an actual function to execute in the receiving window.
+* **args** - (required) An array of arguments to pass to the method to be executed.
+* **windowName** - (optional) The registered name of the window to execute the method at. If not present, the 'default' window is used.
