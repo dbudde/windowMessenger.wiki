@@ -10,3 +10,4 @@ The code on the child iFrame may look something like this.
 
 `$(window).on("messageReceived", function(ev, message, id) { alert(message); });`
 
+You can see an extended example if you download the code base examples directory. You can see the [cross domain example](http://cfapplication.com/projects/windowMessenger/index.html) in action as well by clicking on the link.
