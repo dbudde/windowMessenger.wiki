@@ -13,3 +13,8 @@ The code on the child iFrame may look something like this.
 You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
 
 ## Automatic Registration
+Automatic registration is the process by which the **windowMessage** widget attempts to locate the parent or child windows of the current window. Automatic registration can be turned on by adding a data attribute to the **windowMessenger** script tag like this (`<script src="windowMessenger.js" data-autoregister="true"></script>`). When automatic registration is turned on, the following will occur:
+
+* The widget will register a 'parent' window if there is one for the current window and it will be named 'parent'. It can be retrieved with `$(window).messenger("getWindow", "parent");`.
+* The widget will register a 'top' window if there is one present for the current window that is not the same window as 'parent' and it will be named 'top'. It can be retrieved with `$(window).messenger("getWindow", "top");`.
+* The widget will register any iFrame based child windows if there are any present in the current window and they will be named according to load order 'child#' (ex: child1, child2, child3). These can be retrieved with `$(window).messenger("getWindow", "child1");`.
