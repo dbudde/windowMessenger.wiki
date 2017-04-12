@@ -11,6 +11,7 @@ The code on the child iFrame may look something like this.
 `$(window).on("messageReceived", function(ev, message, id) { alert(message); });`
 
 You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
+<br />
 
 ## Automatic Registration
 Automatic registration is the process by which the **windowMessage** widget attempts to locate the parent or child windows of the current window. Automatic registration can be turned on by adding a data attribute to the **windowMessenger** script tag like this (`<script src="windowMessenger.js" data-autoregister="true"></script>`). When automatic registration is turned on, the following will occur:
@@ -18,3 +19,13 @@ Automatic registration is the process by which the **windowMessage** widget atte
 * The widget will register a 'parent' window if there is one for the current window and it will be named 'parent'. It can be retrieved with `$(window).messenger("getWindow", "parent");`.
 * The widget will register a 'top' window if there is one present for the current window that is not the same window as 'parent' and it will be named 'top'. It can be retrieved with `$(window).messenger("getWindow", "top");`.
 * The widget will register any iFrame based child windows if there are any present in the current window and they will be named according to load order 'child#' (ex: child1, child2, child3). These can be retrieved with `$(window).messenger("getWindow", "child1");`.
+
+Now with all that said, **IT IS NOT RECOMMENDED** to use automatic registration, because it uses the any origin (&#42;) in order to communicate between the unknown windows. This feature works well for testing, but it is a security risk to allow communication from any origin.
+<br />
+
+## Trusted Origins
+Trusted origins refers to browser windows with an origin that is allowed to send messages to the current window. The **windowMessenger** maintains a list of trusted origins so that when messages are received, it can determine if the message should be allowed to execute code or trigger the _messageReceived_ event. There are three ways to add to the trusted origins list.
+
+1. Trusted origins can be listed directly on the **windowMessenger** script tag. Multiple origins can be listed as a comma separated list. Ex: `<script src="windowMessenger.js" data-trustedorigins="http://www.cfapplication.com,cfapplication.com,www.cfapplication.com"></script>`
+2. Trusted origins can be added one at a time using the _addTrustedOrigin()_ method. Ex: `$(window).messenger("addTrustedOrigin", "cfapplication.com")`
+3. Trusted origins are automatically added based on the origin submitted with a call to _registerWindow()_. Ex: `$(window).messenger("registerWindow", "parent", window.parent, "cfapplication.com", true);`
