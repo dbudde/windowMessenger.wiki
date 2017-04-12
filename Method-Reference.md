@@ -32,6 +32,13 @@ Executes a method that is present in another window or passes a function to be e
     $(window).messenger("execute", function(m) { alert(m); }, [message], "frame02");
 <br>
 
+### getTrustedOrigins() - returns array
+Returns an array of the currently registered trusted origins.
+
+#### Usage
+    var trustedOrigins = $(window).messenger("getTrustedOrigins");
+<br>
+
 ### getWindow(windowName, windowOnly) - returns window/windowWrapper
 Retrieves a registered window by the **windowName**. If the window does not exist, then nothing is returned.
 
@@ -78,3 +85,4 @@ Registers a window for use with the **windowMessenger** widget. If the window na
 * **windowName** - (string / required) - The name to use to reference the registered window.
 * **win** - (window object / required) - A reference to the window object to be registered.
 * **origin** - (string / optional / default: '&#42;') - The origin of the window to be communicated with. It is highly recommended for security purposes to use the window's actual origin rather than '&#42;' for any.
+* **isDefault** - (boolean / optional / default: false) - Whether the window should be considered the default window when using methods like _execute()_ and _post()_. The first registered window always gets set to be the default until a new default window is registered.
