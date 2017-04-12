@@ -90,7 +90,7 @@ Registers a window for use with the **windowMessenger** widget. If the window na
 #### Usage
     $(window).messenger("parent", window.parent, "http://www.cfapplication.com", false);
     
-    $(window).messenger("sibling", $("adsWindow")[0].contentWindow, "http://www.cfapplication.com", true);
+    $(window).messenger("sibling", window.parent.siblingFrame, "http://www.cfapplication.com", true);
 <br>
 
 ## Events
