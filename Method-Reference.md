@@ -6,7 +6,19 @@ The rest of this section provides information on the public method reference for
 
 ## Methods
 
-### execute(method, args, windowName)
+### addTrustedOrigin(origin) - returns widgetReference
+Adds an origin to the **windowMessenger** widget as a trusted origin from which messages can be received. Origins are typically both protocol and domain (ex: http://www.domain.com) and require an exact match. This method can also accept just the domain (ex: www.domain.com) and will allow for acceptance of messages regardless of protocol. Partial domain matches do not work (ex: domain.com matching sub.domain.com), but may be a feature in the future. This method is called for each window registered using _registerWindow()_ and adds the origin to the trusted origins. It is recommended not to add "*" to the trusted origins, as this will allow any window message through.
+
+#### Arguments
+* **origin** - (string / required) The origin to add to the trusted origins.
+
+#### Usage
+    $(window).messenger("addTrustedOrigin", "http://www.domain.com");
+    
+    $(window).messenger("addTrustedOrigin", "www.domain.com");
+<br>
+
+### execute(method, args, windowName) - returns widgetReference
 Executes a method that is present in another window or passes a function to be executed in the other window.
 
 #### Arguments
@@ -20,7 +32,7 @@ Executes a method that is present in another window or passes a function to be e
     $(window).messenger("execute", function(m) { alert(m); }, [message], "frame02");
 <br>
 
-### getWindow(windowName, windowOnly)
+### getWindow(windowName, windowOnly) - returns window/windowWrapper
 Retrieves a registered window by the **windowName**. If the window does not exist, then nothing is returned.
 
 #### Arguments
@@ -31,7 +43,7 @@ Retrieves a registered window by the **windowName**. If the window does not exis
     $(window).messenger("getWindow", "adsWindow");
 <br>
 
-### isRegistered(windowName)
+### isRegistered(windowName) - returns boolean
 Returns whether a particular window name has already been used to register a window.
 
 #### Arguments
@@ -41,7 +53,7 @@ Returns whether a particular window name has already been used to register a win
     $(window).messenger("isRegistered", "adsWindow");
 <br>
 
-### post(message, identifier, windowName)
+### post(message, identifier, windowName) - returns widgetReference
 Posts a message to another window. Messages posted to another window can be intercepted in the other window by hooking into the **window** _messageReceived_ event.
 
 #### Arguments
@@ -59,7 +71,7 @@ Posts a message to another window. Messages posted to another window can be inte
     $(window).messenger("post", 2, "refreshAd", "adsWindow");
 <br>
 
-### registerWindow(windowName, win, origin, isDefault)
+### registerWindow(windowName, win, origin, isDefault) - returns widgetReference
 Registers a window for use with the **windowMessenger** widget. If the window name was previously used, then the new window will not be registered.
 
 #### Arguments
