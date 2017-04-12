@@ -2,7 +2,7 @@
 
 `$(window).messenger("methodName", arg1, arg2);`
 
-The rest of this section provides information on the public method reference for **windowMessenger**.
+The rest of this section provides information on the public method and events reference for **windowMessenger**.
 
 ## Methods
 
@@ -86,3 +86,35 @@ Registers a window for use with the **windowMessenger** widget. If the window na
 * **win** - (window object / required) - A reference to the window object to be registered.
 * **origin** - (string / optional / default: '&#42;') - The origin of the window to be communicated with. It is highly recommended for security purposes to use the window's actual origin rather than '&#42;' for any.
 * **isDefault** - (boolean / optional / default: false) - Whether the window should be considered the default window when using methods like _execute()_ and _post()_. The first registered window always gets set to be the default until a new default window is registered.
+
+#### Usage
+    $(window).messenger("parent", window.parent, "http://www.cfapplication.com", false);
+    
+    $(window).messenger("sibling", $("adsWindow")[0].contentWindow, "http://www.cfapplication.com", true);
+<br>
+
+## Events
+
+### messageReceived
+The _messageReceived_ event is fired when the _post()_ method is called and a message is received from another window that is listed in the trusted origins. A function handler passed to _messageReceived_ can expect three arguments.
+
+* **event** - The event itself.
+* **message** - Whatever object was passed as the message when _post()_ was called.
+* **id** - An optional ID that can be passed to identify the message being sent.
+
+#### Usage
+    $(window).on(
+        "messageReceived",
+        function(ev, message, id)
+        {
+            if (id === "debug")
+            {
+                console.log(message);
+            }
+            else
+            {
+                alert(message);
+            }
+        }
+    );
+<br>
