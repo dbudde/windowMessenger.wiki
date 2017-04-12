@@ -12,7 +12,7 @@ Executes a method that is present in another window or passes a function to be e
 #### Arguments
 * **method** - (string or function / required) Either the name of the method to execute on the receiving window or an actual function to execute in the receiving window.
 * **args** - (array / required) An array of arguments to pass to the method to be executed.
-* **windowName** - (string / optional) The registered name of the window to execute the method at. If not present, the 'default' window is used.
+* **windowName** - (string / optional / default: 'default') The registered name of the window to execute the method at. If not present, the 'default' window is used.
 
 #### Usage
     $(window).messenger("execute", "openDialogOnWindow", [title, message]);
@@ -45,10 +45,16 @@ Returns whether a particular window name has already been used to register a win
 Posts a message to another window. Messages posted to another window can be intercepted in the other window by hooking into the **window** _messageReceived_ event.
 
 #### Arguments
-* **message** - (any / required) 
-* **identifier** - (string / required) 
-* **windowName** - (string / optional / default: 'default') 
+* **message** - (any / required) - Any object (string, boolean, date, number, array, object) that the browser _postMessage_ method allows to be sent. Complex objects that cannot be divorced from the owning window (such as the **window** object itself) cannot be passed through to another window.
+* **identifier** - (string / optional / default: '') - An optional identifier to pass with the posted message to help the event handler on the receiving window identify the post.
+* **windowName** - (string / optional / default: 'default') - The name of the registered window to post the message to. If not supplied, the 'default' window will be used.
 
 #### Usage
-    $(window).messenger("post", );
+    $(window).messenger("post", "Greetings!");
+    
+    $(window).messenger("post", 12, "refresh");
+    
+    $(window).messenger("post", {id: 12, name: "John Doe"}, "customer");
+    
+    $(window).messenger("post", 2, "refreshAd", "adsWindow");
 <br>
