@@ -26,3 +26,17 @@ Retrieves a registered window by the **windowName**. If the window does not exis
 #### Arguments
 * **windowName** - (string / required) The registered name of the window to retrieve.
 * **windowOnly** - (boolean / optional / default: true) Whether to return the window object only or the internal object wrapper.
+
+#### Usage
+    $(window).messenger("getWindow", "adsWindow");
+<br>
+
+### isRegistered(windowName)
+Returns whether a particular window name has already been used to register a window.
+
+#### Arguments
+* **windowName** - (string / required) The window name to test and see if it exists.
+
+#### Usage
+    $(window).messenger("isRegistered", "adsWindow");
+<br>
