@@ -40,3 +40,15 @@ Returns whether a particular window name has already been used to register a win
 #### Usage
     $(window).messenger("isRegistered", "adsWindow");
 <br>
+
+### post(message, identifier, windowName)
+Posts a message to another window. Messages posted to another window can be intercepted in the other window by hooking into the **window** _messageReceived_ event.
+
+#### Arguments
+* **message** - (any / required) 
+* **identifier** - (string / required) 
+* **windowName** - (string / optional / default: 'default') 
+
+#### Usage
+    $(window).messenger("post", );
+<br>
