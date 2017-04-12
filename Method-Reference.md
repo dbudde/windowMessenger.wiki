@@ -77,4 +77,4 @@ Registers a window for use with the **windowMessenger** widget. If the window na
 #### Arguments
 * **windowName** - (string / required) - The name to use to reference the registered window.
 * **win** - (window object / required) - A reference to the window object to be registered.
-* **win** - (string / optional / default: '*') - The origin of the window to be communicated with. It is highly recommended for security purposes to use the window's actual origin rather than '*' for any.
+* **win** - (string / optional / default: '**') - The origin of the window to be communicated with. It is highly recommended for security purposes to use the window's actual origin rather than '*' for any.
