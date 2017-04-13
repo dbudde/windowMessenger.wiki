@@ -20,12 +20,15 @@ Additional information and code references can be found in the following section
 
 ## Code Examples & Reference
 
-Code examples are available in the project repository under `/example/cross-domain/` and `/example/local/`.
+Code examples are available in the project repository under `/example/cross-domain/` and `/example/local/`. Both examples demonstrate communication between a parent window and a child iFrame.
 
 * **Cross-Domain** - The cross domain example demonstrates how two windows on different domains can communicate back and forth. This example uses [Automatic Registration](#automatic-registration) which makes us of the any origin (&#42;) in order to facilitate communication between windows since the example does not know the domains involved. Do **NOT** use [Automatic Registration](#automatic-registration) in production systems. Read the section information to understand the security issues.
-* **Local** - 
 
-You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
+Click the link to view a demonstration of the example: <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">Cross Domain Example</a>
+
+* **Local** - The local example contains files that can be ran on your local machine or on your own website. This example expects the files to be contained on the same domain and contains code demonstrating how the window origin is added.
+
+A
 <br />
 
 ## Automatic Registration
