@@ -10,18 +10,22 @@ The code on the child iFrame may look something like this.
 
 `$(window).on("messageReceived", function(ev, message, id) { alert(message); });`
 
-You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
+Additional information and code references can be found in the following sections. Each section contains important information on code use and security, so please review each section.
 
 * [Code Examples & Reference](#code-examples--reference)
 * [Automatic Registration](#automatic-registration)
 * [Trusted Origins](#trusted-origins)
 * [Window Security](#window-security)
-
 <br />
 
 ## Code Examples & Reference
 
-a
+Code examples are available in the project repository under `/example/cross-domain/` and `/example/local/`.
+
+* **Cross-Domain** - The cross domain example demonstrates how two windows on different domains can communicate back and forth. This example uses [Automatic Registration](#automatic-registration) which makes us of the any origin (&#42;) in order to facilitate communication between windows since the example does not know the domains involved. Do **NOT** use [Automatic Registration](#automatic-registration) in production systems. Read the section information to understand the security issues.
+* **Local** - 
+
+You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
 <br />
 
 ## Automatic Registration
