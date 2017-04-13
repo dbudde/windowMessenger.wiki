@@ -15,6 +15,7 @@ Additional information and code references can be found in the following section
 * [Code Examples & Reference](#code-examples--reference)
    * [Method Reference](https://github.com/dbudde/windowMessenger/wiki/Method-Reference)
 * [Automatic Registration](#automatic-registration)
+* [Enable Execute](#enable-execute)
 * [Trusted Origins](#trusted-origins)
 * [Window Security](#window-security)
 <br />
@@ -40,6 +41,10 @@ Automatic registration is the process by which the **windowMessage** widget atte
 * The widget will register any iFrame based child windows if there are any present in the current window and they will be named according to load order 'child#' (ex: child1, child2, child3). These can be retrieved with `$(window).messenger("getWindow", "child1");`.
 
 Now with all that said, **IT IS NOT RECOMMENDED** to use automatic registration, because it uses the any origin (&#42;) in order to communicate between the unknown windows. This feature works well for testing, but it is a security risk to allow communication from any origin.
+<br />
+
+## Enable Execute
+a
 <br />
 
 ## Trusted Origins
