@@ -27,10 +27,14 @@ Now with all that said, **IT IS NOT RECOMMENDED** to use automatic registration,
 Trusted origins refers to browser windows with an origin that is allowed to send messages to the current window. The **windowMessenger** maintains a list of trusted origins so that when messages are received, it can determine if the message should be allowed to execute code or trigger the _messageReceived_ event. There are three ways to add to the trusted origins list.
 
 1. Trusted origins can be listed directly on the **windowMessenger** script tag. Multiple origins can be listed as a comma separated list. Ex:
-    <script src="windowMessenger.js" data-trustedorigins="http://www.cfapplication.com,cfapplication.com,www.cfapplication.com"></script>
+
+`<script src="windowMessenger.js" data-trustedorigins="http://www.cfapplication.com"></script>`
+`<script src="windowMessenger.js" data-trustedorigins="cfapplication.com,www.cfapplication.com"></script>`
 
 2. Trusted origins can be added one at a time using the _addTrustedOrigin()_ method. Ex:
-    $(window).messenger("addTrustedOrigin", "cfapplication.com")
+
+`$(window).messenger("addTrustedOrigin", "cfapplication.com")`
 
 3. Trusted origins are automatically added based on the origin submitted with a call to _registerWindow()_. Ex:
-    $(window).messenger("registerWindow", "parent", window.parent, "cfapplication.com", true);
+
+`$(window).messenger("registerWindow", "parent", window.parent, "cfapplication.com", true);`
