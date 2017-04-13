@@ -15,8 +15,13 @@ You can see an extended example if you download the code base examples directory
 * Code Examples & Reference
 * [Automatic Registration](#automatic-registration)
 * [Trusted Origins](#trusted-origins)
-* Window Security
+* [Window Security](#window-security)
 
+<br />
+
+## Code Examples & Reference
+
+a
 <br />
 
 ## Automatic Registration
@@ -45,3 +50,8 @@ Trusted origins refers to browser windows with an origin that is allowed to send
 3. Trusted origins are automatically added based on the origin submitted with a call to _registerWindow()_. Ex:
 
 `$(window).messenger("registerWindow", "parent", window.parent, "cfapplication.com", true);`
+<br />
+
+## Window Security
+
+a
