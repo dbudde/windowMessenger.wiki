@@ -13,8 +13,8 @@ The code on the child iFrame may look something like this.
 You can see an extended example if you download the code base examples directory. You can also see the <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">cross domain example</a> in action by clicking on the link.
 
 * Code Examples & Reference
-* Automatic Registration
-* Trusted Origins
+* [Automatic Registration](#automatic-registration)
+* [Trusted Origins](#trusted-origins)
 * Window Security
 
 <br />
