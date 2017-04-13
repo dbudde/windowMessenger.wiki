@@ -13,8 +13,8 @@ The code on the child iFrame may look something like this.
 Additional information and code references can be found in the following sections. Each section contains important information on code use and security, so please review each section.
 
 * [Code Examples & Reference](#code-examples--reference)
-* [Automatic Registration](#automatic-registration)
    * [Method Reference](https://github.com/dbudde/windowMessenger/wiki/Method-Reference)
+* [Automatic Registration](#automatic-registration)
 * [Trusted Origins](#trusted-origins)
 * [Window Security](#window-security)
 <br />
