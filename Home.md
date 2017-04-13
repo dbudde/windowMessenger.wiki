@@ -29,6 +29,7 @@ Trusted origins refers to browser windows with an origin that is allowed to send
 1. Trusted origins can be listed directly on the **windowMessenger** script tag. Multiple origins can be listed as a comma separated list. Ex:
 
 `<script src="windowMessenger.js" data-trustedorigins="http://www.cfapplication.com"></script>`
+
 `<script src="windowMessenger.js" data-trustedorigins="cfapplication.com,www.cfapplication.com"></script>`
 
 2. Trusted origins can be added one at a time using the _addTrustedOrigin()_ method. Ex:
