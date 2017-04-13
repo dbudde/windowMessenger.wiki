@@ -14,6 +14,7 @@ Additional information and code references can be found in the following section
 
 * [Code Examples & Reference](#code-examples--reference)
 * [Automatic Registration](#automatic-registration)
+   * [Method Reference](https://github.com/dbudde/windowMessenger/wiki/Method-Reference)
 * [Trusted Origins](#trusted-origins)
 * [Window Security](#window-security)
 <br />
@@ -28,7 +29,7 @@ Code examples are available in the project repository under `/example/cross-doma
 
 * **Local** - The local example contains files that can be ran on your local machine or on your own website. This example expects the files to be contained on the same domain and contains code demonstrating how the window origin is added.
 
-A
+The [Method Reference](https://github.com/dbudde/windowMessenger/wiki/Method-Reference) is available [here](https://github.com/dbudde/windowMessenger/wiki/Method-Reference).
 <br />
 
 ## Automatic Registration
