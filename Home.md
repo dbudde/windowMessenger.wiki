@@ -63,3 +63,6 @@ Trusted origins refers to browser windows with an origin that is allowed to send
 ## Window Security
 
 a
+
+Good security reference(s):
+* [Security-Reviewing Uses of postMessage()](https://gist.github.com/jedp/3005816)
