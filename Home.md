@@ -12,12 +12,17 @@ The code on the child iFrame may look something like this.
 
 Additional information and code references can be found in the following sections. Each section contains important information on code use and security, so please review each section.
 
+* [Dependencies](#dependencies)
 * [Code Examples & Reference](#code-examples--reference)
    * [Method Reference](https://github.com/dbudde/windowMessenger/wiki/Method-Reference)
 * [Automatic Registration](#automatic-registration)
 * [Enable Execute](#enable-execute)
 * [Trusted Origins](#trusted-origins)
 * [Window Security](#window-security)
+<br />
+
+## Dependencies
+**windowMessenger** is a jQuery UI based widget and because of this it has a dependency requirement that jQuery and jQuery UI be loaded in order for it to function. **windowMessenger** uses jQuery UI's widget structure for it's coding framework, but does not use any other portion of jQuery UI and has some limited usage of jQuery selectors, which means it should be compatible with several versions back of jQuery and jQuery UI. **windowMessenger** has only been tested with jQuery 2.2.4 and jQuery UI 1.12.1.
 <br />
 
 ## Code Examples & Reference
