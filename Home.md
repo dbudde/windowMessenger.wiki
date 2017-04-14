@@ -76,7 +76,13 @@ Trusted origins refers to browser windows with an origin that is allowed to send
 
 ## Window Security
 
-a
+This is a brief description of items to be aware of with browser window security and how it relates to **windowMessenger**. In order for there to be communication between windows, there must be a Sending window that will send a message and there must be a Receiving window that will receive a message. The security around sending a message should occur in both windows.
+
+  ### Sending Window
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
+
+  ### Receiving Window
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. 
 
 Good security reference(s):
 * [Security-Reviewing Uses of postMessage()](https://gist.github.com/jedp/3005816)
