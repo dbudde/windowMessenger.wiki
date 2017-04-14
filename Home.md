@@ -44,7 +44,11 @@ Now with all that said, **IT IS NOT RECOMMENDED** to use automatic registration,
 <br />
 
 ## Enable Execute
-a
+**windowMessenger** gives a window the ability to run methods on another window or execute code directly to another window by way of the [execute()](https://github.com/dbudde/windowMessenger/wiki/Method-Reference#executemethod-args-windowname---returns-widgetreference) method. This is an extremely powerful feature, but it also has the security risk that if the [Trusted Origins](#trusted-origins) are mismanaged, that it makes it easier for scripting attacks to occur.
+
+If you do not need the ability to pass code execution between windows and prefer to just use the [post()](https://github.com/dbudde/windowMessenger/wiki/Method-Reference#postmessage-identifier-windowname---returns-widgetreference) method to pass messages between windows, then it is possible to disable the [execute()](https://github.com/dbudde/windowMessenger/wiki/Method-Reference#executemethod-args-windowname---returns-widgetreference) method.  The following code demonstrates how to disable code execution.
+
+`<script src="windowMessenger.js" data-enableexecute="false"></script>`
 <br />
 
 ## Trusted Origins
