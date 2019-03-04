@@ -29,7 +29,7 @@ Additional information and code references can be found in the following section
 
 Code examples are available in the project repository under `/example/cross-domain/` and `/example/local/`. Both examples demonstrate communication between a parent window and a child iFrame.
 
-* **Cross-Domain** - The cross domain example demonstrates how two windows on different domains can communicate back and forth. This example uses [Automatic Registration](#automatic-registration) which makes us of the any origin (&#42;) in order to facilitate communication between windows since the example does not know the domains involved. Do **NOT** use [Automatic Registration](#automatic-registration) in production systems. Read the section information to understand the security issues.
+* **Cross-Domain** - The cross domain example demonstrates how two windows on different domains can communicate back and forth. This example uses [Automatic Registration](#automatic-registration) which makes use of the any origin (&#42;) in order to facilitate communication between windows since the example does not know the domains involved. Do **NOT** use [Automatic Registration](#automatic-registration) in production systems. Read the section information to understand the security issues.
 
    Click the link to view a demonstration of the example: <a href="http://cfapplication.com/projects/windowMessenger/index.html" target="_blank">Cross Domain Example</a>
 
